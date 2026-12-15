@@ -3,6 +3,7 @@
 - **Questions / how-to:** Open a [GitHub Discussion](https://github.com/PaddyMelon/hl7-viewer/discussions).
 - **Bugs:** Use the [bug report template](https://github.com/PaddyMelon/hl7-viewer/issues/new?template=bug_report.yml).
 - **Feature requests:** Use the [feature request template](https://github.com/PaddyMelon/hl7-viewer/issues/new?template=feature_request.yml).
+- **Tasks:** Use the [task template](https://github.com/PaddyMelon/hl7-viewer/issues/new?template=task.yml) for maintenance, documentation, or configuration changes.
 - **Security vulnerabilities:** Follow the [Security Policy](SECURITY.md) to report vulnerabilities privately.
 
 > [!CAUTION]
