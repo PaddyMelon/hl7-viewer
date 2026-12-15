@@ -1,0 +1,46 @@
+name: 🔧 Task
+description: Track maintenance, documentation, or configuration changes
+type: Task
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!CAUTION]
+        > **Never post real patient data.** Use synthetic or fully de-identified HL7 messages only.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What needs to be done?
+      description: A clear description of the task and why it is needed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to complete
+      description: The steps required to complete the task, if applicable.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Links, references, or other context.
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched existing issues and this is not a duplicate
+          required: true
+        - label: This issue contains no real patient data
+          required: true
