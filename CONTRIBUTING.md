@@ -11,7 +11,7 @@ Thanks for your interest in improving HL7 Viewer, a JetBrains IDE plugin for vie
 
 ## Ways to contribute
 
-- **Report bugs or request features:** Use the [issue templates](https://github.com/PaddyMelon/hl7-viewer/issues/new/choose).
+- **Report bugs, request features, or propose tasks:** Use the [issue templates](https://github.com/PaddyMelon/hl7-viewer/issues/new/choose).
 - **Ask or answer questions:** Participate in [GitHub Discussions](https://github.com/PaddyMelon/hl7-viewer/discussions).
 - **Security vulnerabilities:** Follow the [Security Policy](SECURITY.md) to report vulnerabilities privately.
 - **Fix bugs or implement features:** Check for an existing issue first. For larger changes, open an issue to discuss your proposal before writing code.
